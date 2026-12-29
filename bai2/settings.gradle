@@ -1,0 +1,4 @@
+rootProject.name = 'bai2'
+include 'customer-service'
+include 'product-service'
+include 'order-service'
